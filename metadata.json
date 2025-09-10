@@ -1,0 +1,5 @@
+{
+  "name": "Student Group Placement Wheel",
+  "description": "A fun, interactive tool for teachers to randomly assign students to one of five groups using a spinning wheel. Enter a student's name, spin the wheel, and watch as they are automatically placed into a group.",
+  "requestFramePermissions": []
+}
